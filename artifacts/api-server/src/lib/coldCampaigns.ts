@@ -27,6 +27,7 @@ import {
   TEAM_FOUNDING_RATE_MONTHLY,
   TEAM_FOUNDING_RATE_YR,
   TEAM_REGULAR_RATE_YR,
+  REPORTS_VALUE,
 } from "../../../hollywood-sales-wire/src/lib/constants.ts";
 import { formatPrice } from "../../../hollywood-sales-wire/src/lib/publicPricing.ts";
 import {
@@ -50,6 +51,7 @@ const MONITOR_FIRST = "Karilyn";
 
 /** E1=Day0, E2=+1, E3=+1, E4=+2, E5=+3 → E5 lands on Day 7. */
 const STEP_DELAYS = [0, 1, 1, 2, 3] as const;
+const REPORTS_VALUE_LABEL = `$${formatPrice(REPORTS_VALUE)}`;
 const INDIVIDUAL_FOUNDING_PRICES = `$${formatPrice(FOUNDING_RATE_YR)}/year or $${formatPrice(FOUNDING_RATE_MONTHLY, true)}/month`;
 const TEAM_FOUNDING_PRICES = `$${formatPrice(TEAM_FOUNDING_RATE_YR)}/year or $${formatPrice(TEAM_FOUNDING_RATE_MONTHLY, true)}/month`;
 const INDIVIDUAL_REGULAR_PRICE = `$${formatPrice(REGULAR_RATE_YR)}/year`;
@@ -310,15 +312,15 @@ The rights-deal-to-requisition timeline, so you know when to start watching a ta
 
 How to run a requisition sweep on any account in about twenty minutes a week, with nothing but public pages.
 
-Each report is valued at $119: this is the kind of thing you could sit through a $2,000 sales conference and never hear, because the people who know it are using it, not teaching it.
+This is the kind of thing you could sit through a $2,000 sales conference and never hear, because the people who know it are using it, not teaching it.
 
-The other two reports do the same for the other two signal sources. The Spend Map ($119 value) hands you the territory. The $6.6 Billion Greenlight Window ($119 value) hands you the calendar.
+The other two reports do the same for the other two signal sources. The Spend Map hands you the territory. The $6.6 Billion Greenlight Window hands you the calendar.
 
 Map, calendar, craft. A complete prospecting system.
 
 Reports teach you to fish. The Wire hands you fish every Tuesday — because you have a quota, and the filings don't read themselves.
 
-All three reports, valued at $357 total, are free with a Founding Membership through a valid offer link. The individual founding rate is ${INDIVIDUAL_FOUNDING_PRICES}; the Team rate is ${TEAM_FOUNDING_PRICES}. Regular rates are ${INDIVIDUAL_REGULAR_PRICE} individual and ${TEAM_REGULAR_PRICE} Team.
+All three reports, valued at ${REPORTS_VALUE_LABEL} total, are free with a Founding Membership through a valid offer link. The individual founding rate is ${INDIVIDUAL_FOUNDING_PRICES}; the Team rate is ${TEAM_FOUNDING_PRICES}. Regular rates are ${INDIVIDUAL_REGULAR_PRICE} individual and ${TEAM_REGULAR_PRICE} Team.
 
 https://hollywoodsaleswire.com/founding-offer?utm_source=cold&utm_medium=email&utm_campaign=${tag}&utm_content=e3
 
@@ -339,13 +341,13 @@ ${MEMBERSHIP_INCLUDES_LINE}
 
 What Founding Members get on top — the three Special Reports. These are one-time bonuses, free when you join during this offer, delivered immediately, and yours to keep forever.
 
-The Spend Map ($119 value) — the honest map of the production economy's money. Three oceans the headlines ignore — physical production, sports rights, localization — each walked with receipts. Plus the truth about AI spend: real, growing, honestly sized fourth.
+The Spend Map — the honest map of the production economy's money. Three oceans the headlines ignore — physical production, sports rights, localization — each walked with receipts. Plus the truth about AI spend: real, growing, honestly sized fourth.
 
-The $6.6 Billion Greenlight Window ($119 value) — the tax-credit award system as a prospecting machine: which states publish award lists, on what calendar, and the greenlight-to-spend window when a production does nearly all of its buying.
+The $6.6 Billion Greenlight Window — the tax-credit award system as a prospecting machine: which states publish award lists, on what calendar, and the greenlight-to-spend window when a production does nearly all of its buying.
 
-The Requisition Read ($119 value) — careers pages as buying signals: the job-title tells glossary, the posting patterns that announce a landed budget before any purchase order, and the full named walkthrough of a nine-figure streaming-sports buildout.
+The Requisition Read — careers pages as buying signals: the job-title tells glossary, the posting patterns that announce a landed budget before any purchase order, and the full named walkthrough of a nine-figure streaming-sports buildout.
 
-That's $357 in Special Reports — a crash course in producing your own hot leads that the $15,000-a-year databases don't teach, because their business is renting the same tired names to everyone.
+That's ${REPORTS_VALUE_LABEL} in Special Reports — a crash course in producing your own hot leads that the $15,000-a-year databases don't teach, because their business is renting the same tired names to everyone.
 
 (And no — I will never rent this subscriber list to anyone, for any purpose. Your prospects stay fresh and so does your inbox.)
 
@@ -353,7 +355,7 @@ The price. The regular rate is ${INDIVIDUAL_REGULAR_PRICE} for an individual or 
 
 Subscribe through a valid offer link and the Founding Member rate is ${INDIVIDUAL_FOUNDING_PRICES} for an individual, or ${TEAM_FOUNDING_PRICES} for a Team of up to five. Your rate is locked for as long as you stay a member.
 
-${MEMBERSHIP_INCLUDES_LINE} The three Special Reports are valued at $357 total.
+${MEMBERSHIP_INCLUDES_LINE} The three Special Reports are valued at ${REPORTS_VALUE_LABEL} total.
 
 The guarantee — you risk nothing. ${GUARANTEE_WITHOUT_MONTHLY_REPORT}
 
@@ -378,7 +380,7 @@ At midnight Eastern tonight, this offer closes. Here's what changes at 12:01:
 
 The individual rate goes from ${INDIVIDUAL_FOUNDING_PRICES} to ${INDIVIDUAL_REGULAR_PRICE}. For a Team of up to five, the offer is ${TEAM_FOUNDING_PRICES}; the regular rate is ${TEAM_REGULAR_PRICE}.
 
-The three Special Reports — The Spend Map, The $6.6 Billion Greenlight Window, and The Requisition Read — are valued at $357 total and are no longer free with membership.
+The three Special Reports — The Spend Map, The $6.6 Billion Greenlight Window, and The Requisition Read — are valued at ${REPORTS_VALUE_LABEL} total and are no longer free with membership.
 
 The lock disappears. Founding Members keep their offer rate for as long as they stay members. Everyone after tonight pays the regular rate, including future increases.
 
@@ -388,7 +390,7 @@ And here's what doesn't change either way: every week, somewhere in the public r
 
 It won't be the reps working the rented lists. Those names have been pitched to death by everyone who rented them — the prospects stopped listening months ago. The first call that lands will come from someone working leads that are two weeks old instead of six months, calling prospects who still answer the phone. The only question is whether that someone works for you or for your competitor.
 
-The Special Reports are valued at $357 total, and they're yours to keep, alongside a 90-day everything-to-keep guarantee and a sales briefing built on live rather than rented leads.
+The Special Reports are valued at ${REPORTS_VALUE_LABEL} total, and they're yours to keep, alongside a 90-day everything-to-keep guarantee and a sales briefing built on live rather than rented leads.
 
 You risk nothing. The deadline is real. It's tonight.
 

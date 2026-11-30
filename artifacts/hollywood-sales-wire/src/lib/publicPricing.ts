@@ -6,7 +6,6 @@ import {
   FOUNDING_RATE_YR,
   REGULAR_RATE_YR,
   REPORTS_VALUE,
-  SPECIAL_REPORT_VALUE,
   TEAM_FOUNDING_RATE_MONTHLY,
   TEAM_FOUNDING_RATE_YR,
   TEAM_REGULAR_RATE_YR,
@@ -59,7 +58,7 @@ export function generateLlmsPricingLines(template: string): string {
   const generatedLines = [
     `- Individual membership: $${formatPrice(REGULAR_RATE_YR)}/year.`,
     `- Team membership (up to 5 seats): $${formatPrice(TEAM_REGULAR_RATE_YR)}/year.`,
-    `- Special Reports included with membership: The Spend Map, The $6.6 Billion Greenlight Window, and The Requisition Read ($${formatPrice(SPECIAL_REPORT_VALUE)} each; $${formatPrice(REPORTS_VALUE)} total value).`,
+    `- Special Reports included with membership: The Spend Map, The $6.6 Billion Greenlight Window, and The Requisition Read ($${formatPrice(REPORTS_VALUE)} total value).`,
     `- Founding pricing: Individual $${formatPrice(FOUNDING_RATE_YR)}/year or $${formatPrice(FOUNDING_RATE_MONTHLY, true)}/month; Team $${formatPrice(TEAM_FOUNDING_RATE_YR)}/year or $${formatPrice(TEAM_FOUNDING_RATE_MONTHLY, true)}/month (up to 5 seats), available only through a valid, active offer link.`,
   ];
   const prefixes = [

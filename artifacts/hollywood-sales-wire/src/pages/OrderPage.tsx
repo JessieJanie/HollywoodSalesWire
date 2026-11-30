@@ -8,7 +8,6 @@ import {
   TEAM_REGULAR_RATE_YR,
   FOUNDING_RATE_MONTHLY,
   REPORTS_VALUE,
-  SPECIAL_REPORT_VALUE,
   TEAM_FOUNDING_RATE_MONTHLY,
 } from "@/lib/constants";
 import { preserveDeadlineOnUrl, type FoundingDeadline } from "@/lib/foundingDeadline";
@@ -91,16 +90,16 @@ export function PricingContent({
   const individualFeatures = founding
     ? [
         "52 issues of the Tuesday Wire",
-        <span key="1"><strong>Bonus:</strong> The Spend Map (${SPECIAL_REPORT_VALUE.toLocaleString()} value)</span>,
-        <span key="2"><strong>Bonus:</strong> The $6.6 Billion Greenlight Window (${SPECIAL_REPORT_VALUE.toLocaleString()} value)</span>,
-        <span key="3"><strong>Bonus:</strong> The Requisition Read (${SPECIAL_REPORT_VALUE.toLocaleString()} value)</span>,
+        <span key="1"><strong>Bonus:</strong> The Spend Map</span>,
+        <span key="2"><strong>Bonus:</strong> The $6.6 Billion Greenlight Window</span>,
+        <span key="3"><strong>Bonus:</strong> The Requisition Read</span>,
         "90-day money-back guarantee"
       ]
     : [
         "52 issues of the Tuesday Wire",
-        <span key="1"><strong>Bonus:</strong> The Spend Map (${SPECIAL_REPORT_VALUE.toLocaleString()} value)</span>,
-        <span key="2"><strong>Bonus:</strong> The $6.6 Billion Greenlight Window (${SPECIAL_REPORT_VALUE.toLocaleString()} value)</span>,
-        <span key="3"><strong>Bonus:</strong> The Requisition Read (${SPECIAL_REPORT_VALUE.toLocaleString()} value)</span>,
+        <span key="1"><strong>Bonus:</strong> The Spend Map</span>,
+        <span key="2"><strong>Bonus:</strong> The $6.6 Billion Greenlight Window</span>,
+        <span key="3"><strong>Bonus:</strong> The Requisition Read</span>,
         "90-day money-back guarantee"
       ];
 

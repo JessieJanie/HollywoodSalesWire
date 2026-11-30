@@ -27,11 +27,11 @@
     "INDIVIDUAL_FOUNDING_MONTHLY": "https://buy.stripe.com/eVqbJ04692a70gvfdL3ks0l",
     "TEAM_FOUNDING_MONTHLY": "https://buy.stripe.com/eVq5kC9qteWTaV94z73ks0n"
   },
-  "reports_value": 357,
+  "reports_value": 49,
   "canonical_offer_path": "/founding-offer",
   "deadline_param": "d",
   "deadline_format": "YYYY-MM-DD",
   "deadline_closes_at": "11:59 PM",
   "deadline_timezone": "America/New_York",
-  "generated_at": "2026-11-15T08:08:17.697Z"
+  "generated_at": "2026-11-30T19:35:42.828Z"
 }

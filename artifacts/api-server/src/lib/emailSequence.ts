@@ -28,6 +28,7 @@ import {
   TEAM_FOUNDING_RATE_MONTHLY,
   TEAM_FOUNDING_RATE_YR,
   TEAM_REGULAR_RATE_YR,
+  REPORTS_VALUE,
 } from "../../../hollywood-sales-wire/src/lib/constants.ts";
 import { formatPrice } from "../../../hollywood-sales-wire/src/lib/publicPricing.ts";
 import {
@@ -40,6 +41,7 @@ import {
 
 export const FROM_ADDRESS = "Hollywood Sales Wire <briefings@hollywoodsaleswire.com>";
 export const SITE_URL = process.env.SITE_URL ?? "https://hollywoodsaleswire.com";
+const REPORTS_VALUE_LABEL = `$${formatPrice(REPORTS_VALUE)}`;
 const INDIVIDUAL_FOUNDING_PRICES = `$${formatPrice(FOUNDING_RATE_YR)}/year or $${formatPrice(FOUNDING_RATE_MONTHLY, true)}/month`;
 const TEAM_FOUNDING_PRICES = `$${formatPrice(TEAM_FOUNDING_RATE_YR)}/year or $${formatPrice(TEAM_FOUNDING_RATE_MONTHLY, true)}/month`;
 const INDIVIDUAL_REGULAR_PRICE = `$${formatPrice(REGULAR_RATE_YR)}/year`;
@@ -159,7 +161,7 @@ ${p("And it's worse than stale: the list companies rent those same names out, ov
 ${p("Meanwhile the hot list — who got money this month and has to spend it — sits in public filings that almost nobody in sales reads, because reading them is a genuinely tedious skill.")}
 ${p("That's the entire idea behind Hollywood Sales Wire: I read the filings, the award lists, the requisitions, and the money flows every week, and every Tuesday you get the names — who just got funded, what they're about to buy, and when the window closes.")}
 ${p("Cold leads are a commodity. Hot leads are an edge.")}
-${p(`The offer is live right now: use your valid offer link by midnight Eastern on ${deadlineLabel} — or better, today — to join at the Founding Member rate: ${INDIVIDUAL_FOUNDING_PRICES} individual; ${TEAM_FOUNDING_PRICES} Team (up to five seats). Regular rates are ${INDIVIDUAL_REGULAR_PRICE} individual and ${TEAM_REGULAR_PRICE} Team. Your rate is locked in for as long as you stay. Three Special Reports, valued at $357 total, arrive free and immediately with your membership, alongside your first issue of the Wire this coming Tuesday.`)}
+${p(`The offer is live right now: use your valid offer link by midnight Eastern on ${deadlineLabel} — or better, today — to join at the Founding Member rate: ${INDIVIDUAL_FOUNDING_PRICES} individual; ${TEAM_FOUNDING_PRICES} Team (up to five seats). Regular rates are ${INDIVIDUAL_REGULAR_PRICE} individual and ${TEAM_REGULAR_PRICE} Team. Your rate is locked in for as long as you stay. Three Special Reports, valued at ${REPORTS_VALUE_LABEL} total, arrive free and immediately with your membership, alongside your first issue of the Wire this coming Tuesday.`)}
 ${p("I'll make the full case over the next few weeks. But if you already know what a two-week-old award list is worth to your pipeline, there's no reason to wait:")}
 ${cta("View the Founding Member offer", utm(offerUrl, 1))}
 ${sig}
@@ -190,7 +192,7 @@ ${p("And to hand you the system itself, three Special Reports come free with you
 <li><strong>The $6.6 Billion Greenlight Window</strong> — the state tax-credit system, decoded as a prospecting machine. Which states publish award lists, on what calendar, where to find them — and the window between greenlight and spend, when a production hires, books, and buys nearly everything it will ever buy. Get the calendar right and you're calling the week the money lands, not the quarter after it's spent.</li>
 <li><strong>The Requisition Read</strong> — careers pages as disclosure documents: job-title signals, posting patterns that reveal a buildout before a purchase order, and a full named walkthrough of a nine-figure case.</li>
 </ul>
-${p(`Use your valid offer link by ${deadlineLabel} — or right now — and all three reports, valued at $357 total, are yours immediately. The Founding Member rate is ${INDIVIDUAL_FOUNDING_PRICES} individual, or ${TEAM_FOUNDING_PRICES} Team (up to five seats). Regular rates are ${INDIVIDUAL_REGULAR_PRICE} individual and ${TEAM_REGULAR_PRICE} Team.`)}
+${p(`Use your valid offer link by ${deadlineLabel} — or right now — and all three reports, valued at ${REPORTS_VALUE_LABEL} total, are yours immediately. The Founding Member rate is ${INDIVIDUAL_FOUNDING_PRICES} individual, or ${TEAM_FOUNDING_PRICES} Team (up to five seats). Regular rates are ${INDIVIDUAL_REGULAR_PRICE} individual and ${TEAM_REGULAR_PRICE} Team.`)}
 ${cta("View the Founding Member offer", utm(offerUrl, 2))}
 ${p("Next week I'll show you the method working on a real example.")}
 ${sig}`,
@@ -218,11 +220,11 @@ ${p("The Requisition Read — one of the three Special Reports included with you
 <li>The rights-deal-to-requisition timeline, so you know when to start watching a target account.</li>
 <li>How to run a requisition sweep on any account in about twenty minutes a week, with nothing but public pages.</li>
 </ul>
-${p("Each report is valued at $119: this is the kind of thing you could sit through a $2,000 sales conference and never hear, because the people who know it are using it, not sharing it.")}
-${p("The other two reports round out the system. The Spend Map ($119 value) hands you the territory. The $6.6 Billion Greenlight Window ($119 value) hands you the calendar.")}
+${p("This is the kind of thing you could sit through a $2,000 sales conference and never hear, because the people who know it are using it, not sharing it.")}
+${p("The other two reports round out the system. The Spend Map hands you the territory. The $6.6 Billion Greenlight Window hands you the calendar.")}
 ${p("Case, calendar, craft. A complete prospecting system — and the fountainhead of the numbers the $15K databases keep promising and keep not delivering.")}
 ${p("The reports show you how to fish. The Wire hands you fish every Tuesday — because you have a quota, and the filings don't read themselves.")}
-${p(`All three reports are valued at $357 total and included with your membership. Use a valid offer link by ${deadlineLabel} to join at ${INDIVIDUAL_FOUNDING_PRICES} individual, or ${TEAM_FOUNDING_PRICES} Team (up to five seats); regular rates are ${INDIVIDUAL_REGULAR_PRICE} individual and ${TEAM_REGULAR_PRICE} Team. The offer price is locked for as long as you stay. Subscribe today and the reports hit your inbox today, with your first Wire this Tuesday.`)}
+${p(`All three reports are valued at ${REPORTS_VALUE_LABEL} total and included with your membership. Use a valid offer link by ${deadlineLabel} to join at ${INDIVIDUAL_FOUNDING_PRICES} individual, or ${TEAM_FOUNDING_PRICES} Team (up to five seats); regular rates are ${INDIVIDUAL_REGULAR_PRICE} individual and ${TEAM_REGULAR_PRICE} Team. The offer price is locked for as long as you stay. Subscribe today and the reports hit your inbox today, with your first Wire this Tuesday.`)}
 ${cta("View the Founding Member offer", utm(offerUrl, 3))}
 ${sig}`,
         unsubscribeUrl,
@@ -241,15 +243,15 @@ ${p("Every Tuesday, you get the week's live buying signals — new tax-credit aw
 ${p(MEMBERSHIP_INCLUDES_LINE)}
 ${p("<strong>The three Special Reports — free with your membership, delivered immediately, yours to keep forever.</strong> These are one-time bonuses included with every membership:")}
 <ul>
-<li><strong>The Spend Map</strong> ($119 value) — a sourced map of spending across physical production, sports rights, localization, and AI.</li>
-<li><strong>The $6.6 Billion Greenlight Window</strong> ($119 value) — the tax-credit award system as a prospecting machine: which states publish award lists, on what calendar, and the greenlight-to-spend window when a production does nearly all of its buying.</li>
-<li><strong>The Requisition Read</strong> ($119 value) — careers pages as buying signals: job-title tells, posting patterns that announce a landed budget before any purchase order, and a named walkthrough of a nine-figure streaming-sports buildout.</li>
+<li><strong>The Spend Map</strong> — a sourced map of spending across physical production, sports rights, localization, and AI.</li>
+<li><strong>The $6.6 Billion Greenlight Window</strong> — the tax-credit award system as a prospecting machine: which states publish award lists, on what calendar, and the greenlight-to-spend window when a production does nearly all of its buying.</li>
+<li><strong>The Requisition Read</strong> — careers pages as buying signals: job-title tells, posting patterns that announce a landed budget before any purchase order, and a named walkthrough of a nine-figure streaming-sports buildout.</li>
 </ul>
-${p("That's $357 in Special Reports — a crash course in producing your own hot leads that the $15,000-a-year databases will never reveal, because their business is renting the same tired names to everyone.")}
+${p(`That's ${REPORTS_VALUE_LABEL} in Special Reports — a crash course in producing your own hot leads that the $15,000-a-year databases will never reveal, because their business is renting the same tired names to everyone.`)}
 ${p("(And no — I will never rent this subscriber list to anyone, for any purpose. Your prospects stay fresh and so does your inbox.)")}
 ${p(`<strong>The price.</strong> The regular rate is ${INDIVIDUAL_REGULAR_PRICE} for an individual or ${TEAM_REGULAR_PRICE} for a Team of up to five. One closed deal sourced from one issue pays for years of it.`)}
 ${p(`Use a valid offer link to join at the Founding Member rate: ${INDIVIDUAL_FOUNDING_PRICES} individual, or ${TEAM_FOUNDING_PRICES} Team (up to five seats). Your rate is locked for as long as you stay a member.`)}
-${p(MEMBERSHIP_INCLUDES_LINE + " The three Special Reports are valued at $357 total.")}
+${p(`${MEMBERSHIP_INCLUDES_LINE} The three Special Reports are valued at ${REPORTS_VALUE_LABEL} total.`)}
 ${p("<strong>The guarantee — you risk nothing.</strong> " + GUARANTEE_WITHOUT_MONTHLY_REPORT)}
 ${p(`<strong>The deadline.</strong> This is a limited-time offer, and the clock is real: it ends at midnight Eastern on ${deadlineLabel}. After that, the founding offer is withdrawn; regular membership is ${INDIVIDUAL_REGULAR_PRICE} individual or ${TEAM_REGULAR_PRICE} Team (up to five seats).`)}
 ${p("Subscribe now and the three Special Reports arrive immediately — start running the system this weekend — with your first Wire on Tuesday.")}
@@ -275,7 +277,7 @@ ${p("At midnight Eastern tonight, this launch offer closes. Here's what changes 
 ${p("Subscribe before midnight and everything is immediate: the three Special Reports and your first issue of the Wire, both in your inbox.")}
 ${p("And here's what doesn't change either way: every week, somewhere in the public record, productions with fresh budgets and hard spending deadlines quietly announce themselves — in award lists, in requisitions, in money flows. Somebody's going to read those signals and make the first call.")}
 ${p("It won't be the reps working the rented lists. Those names have been pitched to death by everyone who rented them — the prospects stopped listening months ago. The first call that lands will come from someone working leads that are two weeks old instead of six months, calling prospects who still answer the phone. The only question is whether that someone works for you or for your competitor.")}
-${p("The Special Reports are valued at $357 total, and they're yours to keep, alongside a 90-day everything-to-keep guarantee and a sales briefing built on live rather than rented leads.")}
+${p(`The Special Reports are valued at ${REPORTS_VALUE_LABEL} total, and they're yours to keep, alongside a 90-day everything-to-keep guarantee and a sales briefing built on live rather than rented leads.`)}
 ${p("You risk nothing. The deadline is real. It's tonight.")}
 ${cta("View the Founding Member offer before midnight", utm(offerUrl, 5))}
 ${p("Whatever you decide, thank you for reading this far. If the Wire isn't for you, I hope these last several weeks at least changed how you look at a careers page.")}

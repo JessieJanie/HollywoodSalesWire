@@ -41,5 +41,7 @@ export const TEAM_REGULAR_RATE_YR = 575;
 export const TEAM_FOUNDING_RATE_YR = 299;
 export const TEAM_FOUNDING_RATE_MONTHLY = 32.5;
 
-export const REPORTS_VALUE = 357;
-export const SPECIAL_REPORT_VALUE = REPORTS_VALUE / 3;
+// THE single stated value of the three Special Reports, all together, in dollars.
+// Site, llms.txt, pricing.json and app emails render it from here; never state per-report values.
+// Set to $49 by Karilyn on 2026-11-30 (was $357 = 3 x $119).
+export const REPORTS_VALUE = 49;

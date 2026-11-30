@@ -5,7 +5,6 @@ import {
   FOUNDING_RATE_YR,
   REPORTS_VALUE,
   REGULAR_RATE_YR,
-  SPECIAL_REPORT_VALUE,
   TEAM_FOUNDING_RATE_MONTHLY,
   TEAM_FOUNDING_RATE_YR,
   TEAM_REGULAR_RATE_YR,
@@ -158,26 +157,20 @@ export default function SalesPage() {
               {[
                 {
                   title: "The Spend Map",
-                  value: `$${SPECIAL_REPORT_VALUE.toLocaleString()} value`,
                   desc: "How Warner Bros. Discovery is actually building its AI capability, 8,700 miles from Burbank — who is hired, where, at what cost, and for what work, drawn from job postings, government records, corporate filings, and salary data on two continents. Not a scandal; a map."
                 },
                 {
                   title: "The $6.6 Billion Greenlight Window",
-                  value: `$${SPECIAL_REPORT_VALUE.toLocaleString()} value`,
                   desc: "The state tax-credit system decoded. Which states publish lists, on what calendar, and the narrow window between greenlight and spend when a production buys everything."
                 },
                 {
                   title: "The Requisition Read",
-                  value: `$${SPECIAL_REPORT_VALUE.toLocaleString()} value`,
                   desc: "Careers pages as disclosure documents. The job-title tells, the posting patterns that reveal a buildout weeks before any purchase order, and a full named walkthrough of a nine-figure streaming-sports buildout."
                 }
               ].map((report, i) => (
                 <div key={i} className="flex flex-col sm:flex-row gap-5 p-6 border-l-2 border-primary bg-card shadow-sm hover:shadow-md transition-shadow">
                   <div className="sm:w-1/3 shrink-0">
                     <h4 className="font-serif font-bold text-lg text-foreground">{report.title}</h4>
-                    <span className="inline-block mt-2 px-2 py-1 bg-secondary text-secondary-foreground text-xs font-mono-data rounded-sm font-bold">
-                      {report.value}
-                    </span>
                   </div>
                   <div className="sm:w-2/3">
                     <p className="text-muted-foreground leading-relaxed text-sm m-0">
